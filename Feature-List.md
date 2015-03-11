@@ -1,1 +1,1 @@
-## Feature List [#3](../issues/3)
+## Feature List [#2](../issues/2)
