@@ -1,6 +1,6 @@
 ## Feature List [#2](../issues/2)
 
-[우선순위 표 ](https://docs.google.com/spreadsheets/d/12Zgd77-lXuhNpwAX-2mM4-ibDIdWTtoF82vVAAlzGGg/edit?usp=sharing)
+[우선순위 표(구글드라이브)](https://docs.google.com/spreadsheets/d/12Zgd77-lXuhNpwAX-2mM4-ibDIdWTtoF82vVAAlzGGg/edit?usp=sharing)
 
  - 기획 마무리
  - feature list 작성
