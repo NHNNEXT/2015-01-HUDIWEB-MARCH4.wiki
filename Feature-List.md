@@ -1,5 +1,7 @@
 ## Feature List [#2](../issues/2)
 
+[우선순위 표 ](https://docs.google.com/spreadsheets/d/12Zgd77-lXuhNpwAX-2mM4-ibDIdWTtoF82vVAAlzGGg/edit?usp=sharing)
+
  - 기획 마무리
  - feature list 작성
  - 이슈 / 마일스톤 등록
@@ -39,6 +41,5 @@
  - 이용자간 상호작용
    - 다른 사용자에게 빨리 하라고 할 수 있다.
    - 팀장이 팀원의 할일 수행 여부를 체크할 수 있다.(우선순위 낮음)
-
 
 
