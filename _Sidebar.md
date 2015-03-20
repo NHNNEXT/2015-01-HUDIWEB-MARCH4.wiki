@@ -2,7 +2,7 @@
 - [[서버셋팅과정|서버셋팅과정]]
 
 ### 회의록
-- [[회의 요약|회의 요약]]
+- [[팀 활동 요약|팀 활동 요약]]
 - [[주제 아이디어|팀 프로젝트 주제 아이디어]]
 - [[Feature List|Feature List]]
 - [Feature List(google doc)](https://docs.google.com/spreadsheets/d/12Zgd77-lXuhNpwAX-2mM4-ibDIdWTtoF82vVAAlzGGg/edit#gid=0)
