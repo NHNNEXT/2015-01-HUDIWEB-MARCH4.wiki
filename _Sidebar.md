@@ -1,5 +1,6 @@
 ### 기획 / 프로젝트 관리
  - [[주제 아이디어|팀 프로젝트 주제 아이디어]]
+ - [[서비스 기획 요약|서비스 기획 요약]]
  - [[Feature List|Feature List]]
  - [Feature List(google doc)](https://docs.google.com/spreadsheets/d/12Zgd77-lXuhNpwAX-2mM4-ibDIdWTtoF82vVAAlzGGg/edit#gid=0)
 
