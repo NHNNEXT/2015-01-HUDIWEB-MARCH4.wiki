@@ -2,6 +2,7 @@
 - [[회의 요약|회의 요약]]
 - [[주제 아이디어|팀 프로젝트 주제 아이디어]]
 - [[Feature List|Feature List]]
+- [Feature List(google doc)](https://docs.google.com/spreadsheets/d/12Zgd77-lXuhNpwAX-2mM4-ibDIdWTtoF82vVAAlzGGg/edit#gid=0)
 - [[3월 18일|3월 18일 회의]]
 - [[3월 13일|3월 13일 회의]]
 - [[3월 11일|3월 11일 회의]]
