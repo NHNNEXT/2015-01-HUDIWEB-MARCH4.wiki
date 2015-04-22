@@ -1,7 +1,6 @@
 정리하면서 항목을 약간 수정하였음. 팀원들의 확인 요망 (박찬진)
 
 #A 사용자
-
 1. 자신의 월드를 1개 가진다.
 2. 공유용 world를 n개 생성할 수 있다.
 3. 생성한 공유용 world 에 다른 사용자를 초대할 수 있다.
@@ -41,3 +40,9 @@
 
 #E 공유맵 참여자의 빌딩 내 로드맵 상의 퀘스트
 1. 위 C 퀘스트 항목의 4,7번 기능을 수행할 수 있다.
+
+
+#사진
+![dbr1](https://cloud.githubusercontent.com/assets/5011544/7273539/a6048f80-e92f-11e4-9760-a97fbbf48905.jpeg)
+![dbr2](https://cloud.githubusercontent.com/assets/5011544/7273565/f4ccfb8e-e92f-11e4-9504-9330ccabfc5c.jpeg)
+![dbr3](https://cloud.githubusercontent.com/assets/5011544/7273567/f6060b1c-e92f-11e4-8c4d-ad3c85db383d.jpeg)
