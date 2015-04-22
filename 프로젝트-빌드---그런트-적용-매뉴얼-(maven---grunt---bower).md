@@ -77,8 +77,8 @@ $ npm install bower -g
 |websrc/img      |webapp/img       | 파일 변경시 목적지 폴더로 복사되고 브라우저 새로고침|
 
 ##TODO
-- 실서버 배포시 이미지 압축[issue#35](/issues/35)
-- 실서버 배포시 js,css concat & uglify[issue#36](/issues/36)
+- 실서버 배포시 이미지 압축[issue#35](/NHNNEXT/2015-01-HUDIWEB-MARCH4/issues/35)
+- 실서버 배포시 js,css concat & uglify[issue#36](/NHNNEXT/2015-01-HUDIWEB-MARCH4/issues/36)
 
 #요약&&주의사항
 1. 깃 클론
