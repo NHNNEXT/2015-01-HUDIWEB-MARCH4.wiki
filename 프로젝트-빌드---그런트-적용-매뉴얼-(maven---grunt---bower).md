@@ -75,5 +75,20 @@ $ npm install bower -g
 |websrc/css/lib  |webapp/css/lib   | css 라이브러리 폴더 - bower로 받은 파일들을 압축해서 여기에 넣음.  build시 목적지 폴더로 복사됨.
 |websrc/img      |webapp/img       | 파일 변경시 목적지 폴더로 복사되고 브라우저 새로고침|
 
+##TODO
+- 실서버 배포시 이미지 압축
+- 실서버 배포시 js,css concat & uglify
 
-
+#요약&&주의사항
+1. 깃 클론
+2. 메이븐 빌드
+3. npm , grunt-cli 글로벌 설치
+4. `grunt watch`
+5. 소스폴더에서 소스 수정 -> 목적폴더로 자동적용 & 브라우저 새로고침 & js 문법 잔소리해줌
+6. 가끔씩 `grunt` 해주면 불필요한 파일이 청소되고 다시 빌드됨
+7. jsp는 기존 방법대로 WEB-INF/jsp 에 직접 작업해도 상관 없음 (tpl.jsp만 clean 됨)
+8. css는 webapp/css에 작업하면 clean시 날아감. 무조건 websrc에 작업해야함.
+9. less는 css와 파일명이 겹치면 안됌.
+10. Gruntfile.js 앞부분에 보면 디렉토리명 셋팅이 있음. 구조나 이름을 바꾸고 싶으면 변경하면 됌.
+11. Gruntfile.js template 부분에 html에 쓸 수 있는 template 설정이 있음. html 안에서 `<%- 변수명 %>` 형태로 사용 가능. `<%= 변수명 %>` <- 요렇게 하면 html entity escape를 안해줌(text가 아닌 소스 코드 쓸 때).
+12. 실서버 배포시 이미지, 파일 압축하는건 아직 안함.
