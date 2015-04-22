@@ -64,7 +64,7 @@ $ npm install bower -g
 `grunt`를 실행하면 clean 한 후에 다시 빌드한다.
 `grunt watch`를 실행하면 파일에 대한 실시간 감시및 동작이 실행된다.
 
-##소스 폳더별 build 및 watch시 동작
+##소스 폴더별 build 및 watch시 동작
 |src|dist|설명|
 |---|----|---|
 |websrc/**/*.html | webapp/WEB-INF/jsp/*.tpl.jsp | template을 이용, 소스 파일 경로를 적용, jsp로 변환하고 브라우저 새로고침.배포 폴더에서 기존의 파일은 *.jsp, 변환된 파일은 *.tpl.jsp로 clean시 *.tpl.jsp만 없어진다.
