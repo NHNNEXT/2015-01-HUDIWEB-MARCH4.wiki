@@ -11,6 +11,7 @@
 - [[API 설정 | API 설정]]
 - [[frontend 빌드 자동화 계획 | frontend 빌드 자동화 계획]]
 - [[프로젝트 빌드 그런트 적용 매뉴얼 (maven grunt bower) | 프로젝트 빌드 그런트 적용 매뉴얼 (maven grunt bower)]]
+- [[angular route로 페이지 추가하는 법 | angular route로 페이지 추가하는 법]]
 
 ### 회의록
 - [[팀 활동 요약|팀 활동 요약]]
