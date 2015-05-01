@@ -44,10 +44,12 @@ angular.js는 one page app을 만드는데 최적화 되어있고, ng-route 모�
 
 - 새로 페이지를 추가하는 요령(example:dummy)
  - 할 일
-   -html 추가, css or less 추가, controller(js)추가, url mapping
+      1. html 추가
+      2. css or less 추가
+      3. controller(js)추가
+      4. url mapping
 
-
- - websrc/dummy.html
+ 1. websrc/dummy.html
     ```html
     <h2>dummy</h2>
     <div>content...</div>
@@ -56,7 +58,7 @@ angular.js는 one page app을 만드는데 최적화 되어있고, ng-route 모�
     `<main ng-view></main>`
     안에 들어가에 된다.
 
- - websrc/css/dummy.less
+ 2. websrc/css/dummy.less
     ```css
     body{background:pink;}
     ```
@@ -67,14 +69,14 @@ angular.js는 one page app을 만드는데 최적화 되어있고, ng-route 모�
     <h2>dummy</h2>
     <div>content...</div>
     ```
- - websrc/js/dummyController.js
+ 3. websrc/js/dummyController.js
     ```js
     march4.app.$controllerProvider.register('dummyController',function($scope){
         //agularjs controller named 'dummyController' <-- 파일명과 일치시켜준다.
     });
     ```
 
- - websrc/js/urlMapping.js
+ 4. websrc/js/urlMapping.js
     ```js
         ....
         .when('/dummy/', {
@@ -84,5 +86,5 @@ angular.js는 one page app을 만드는데 최적화 되어있고, ng-route 모�
         })
     ```
 
- - 보너스: uri에서 파라미터 가져오기
+ 5. 보너스: uri에서 파라미터 가져오기
     작성중...
