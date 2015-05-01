@@ -44,10 +44,7 @@ angular.js는 one page app을 만드는데 최적화 되어있고, ng-route 모�
 
 - 새로 페이지를 추가하는 요령(example:dummy)
  - 할 일
-  - html 추가
-  - css or less 추가
-  - controller(js)추가
-  - url mapping
+   -html 추가, css or less 추가, controller(js)추가, url mapping
 
 
  - websrc/dummy.html
